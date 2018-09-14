@@ -20,3 +20,8 @@ Install like any other extension.
 
 # What results can you expect?
 In the OUT folder, a new **Processed.sql** will be created.
+
+**Note:**
+This tool is NOT alternative for DDL to be requested from customer for actual application analysis.
+Use this only in case when Database DDL compatible with SQL Analyzer is not available.
+May be for POC, AIP Migration Testing etc.
